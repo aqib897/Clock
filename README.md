@@ -66,7 +66,7 @@ clock-app/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/clock-app.git
+   git clone https://github.com/aqib897/clock-app.git
    ```
 2. Open `index.html` in your browser.
 3. View the live digital clock.
